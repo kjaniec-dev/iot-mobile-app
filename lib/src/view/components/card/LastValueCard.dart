@@ -24,8 +24,7 @@ class LastValueCardContent {
 class LastValueCard extends StatelessWidget {
   final LastValueProperty lastValueProperty;
 
-  const LastValueCard({required this.lastValueProperty, Key? key})
-      : super(key: key);
+  const LastValueCard({required this.lastValueProperty, super.key});
 
   @override
   Widget build(BuildContext context) {

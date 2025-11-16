@@ -7,7 +7,7 @@ import '../../../../models/events/Event.dart';
 class EventListView extends StatelessWidget {
   final List<Event> events;
 
-  const EventListView({required this.events, Key? key}) : super(key: key);
+  const EventListView({required this.events, super.key});
 
   @override
   Widget build(BuildContext context) {

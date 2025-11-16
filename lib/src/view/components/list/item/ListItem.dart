@@ -14,8 +14,7 @@ class ListItem extends StatelessWidget {
       required this.leadingIcon,
       required this.trailingIcon,
       required this.secondaryText,
-      Key? key})
-      : super(key: key);
+      super.key});
 
   @override
   Widget build(BuildContext context) {

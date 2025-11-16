@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
@@ -51,11 +50,11 @@ const Icon unknownIcon = Icon(
   color: Colors.black,
 );
 const Icon caretUpIcon = Icon(
-  CupertinoIcons.up_arrow,
+  Icons.arrow_upward,
   color: caretUpColor,
 );
 const Icon caretDownIcon = Icon(
-  CupertinoIcons.down_arrow,
+  Icons.arrow_downward,
   color: caretDownColor,
 );
 const Icon clockIcon = Icon(
@@ -63,19 +62,19 @@ const Icon clockIcon = Icon(
   color: primaryColor,
 );
 const Icon lastValueDataIcon = Icon(
-  CupertinoIcons.antenna_radiowaves_left_right,
+  Icons.sensors,
   color: dataColor,
 );
 const Icon currentEventsIcon = Icon(
-  CupertinoIcons.exclamationmark_octagon_fill,
+  Icons.warning_amber_rounded,
   color: primaryColor,
 );
 const Icon latestEventsIcon = Icon(
-  CupertinoIcons.list_dash,
+  Icons.list,
   color: primaryColor,
 );
-const Icon lastValuesIcon = Icon(CupertinoIcons.speedometer);
-const Icon eventsIcon = Icon(CupertinoIcons.square_list) ;
+const Icon lastValuesIcon = Icon(Icons.speed);
+const Icon eventsIcon = Icon(Icons.event_note);
 
 //Miscellaneous
 const sizedBox16 = SizedBox(
