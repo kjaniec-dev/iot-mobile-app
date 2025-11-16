@@ -10,7 +10,7 @@ import '../list/view/EventListView.dart';
 import '../snackbar/snackbar.dart';
 
 class EventsTab extends StatefulWidget {
-  const EventsTab({Key? key}) : super(key: key);
+  const EventsTab({super.key});
 
   @override
   State<EventsTab> createState() => _EventsTabState();

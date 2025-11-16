@@ -1,7 +1,6 @@
 // Home Tab
 import 'dart:convert';
 
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:iot_mobile_app/src/view/components/IconWithText.dart';
 import 'package:iot_mobile_app/src/view/components/constants.dart';
@@ -12,7 +11,7 @@ import '../card/LastValueCard.dart';
 class LastValueTab extends StatefulWidget {
   final Stream stream;
 
-  const LastValueTab({required this.stream, Key? key}) : super(key: key);
+  const LastValueTab({required this.stream, super.key});
 
   @override
   State<LastValueTab> createState() => _LastValueTabState();

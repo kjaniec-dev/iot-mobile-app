@@ -7,7 +7,7 @@ class ListHeader extends StatelessWidget {
   final String title;
   final Icon icon;
 
-  const ListHeader({required this.title, required this.icon, Key? key}) : super(key: key);
+  const ListHeader({required this.title, required this.icon, super.key});
 
   @override
   Widget build(BuildContext context) {
